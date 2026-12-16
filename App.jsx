@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useState } from "react";
 import { Crown, Sparkles, Vote, RefreshCw, ShieldCheck, Globe2 } from "lucide-react";
 import { isSupabaseConfigured, supabase } from "./supabase";
 
